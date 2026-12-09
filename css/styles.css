@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+:root{
+--color-bg: #0D121C; /*Fondo general*/
+--color-surface: #1C2333; /*Tarjetas de testimonios*/
+--color-footer: #1E293B; /*Pie de página*/
+--color-accent: #D6F98A ;/*Botones, íconos, etiquetas, título destacado*/
+--color-text: #FFFFFF; /*Títulos y texto principal*/
+--color-muted: #8A93A6; /*Párrafos secundarios*/
+--color-on-accent: #0D121C; /*Texto sobre fondo lima*/
+--color-error: #FF6B6B ;/*Campo de correo inválido*/
+/*Tipografía Inter Google Fonts, pesos 400 · 500 · 600 · 700, en todo el
+sitio*/
+/*Radio "píldora" 999px Botones, inputs, etiquetas*/
+/*Radio tarjeta 24px Tarjetas e imagen de "Nosotros"*/
+}
+body{
+    background-color: var(--color-bg);
+}
+h1, h2, h5{
+    color: var(--color-text);
+}
+h1{
+    font-weight: 700;
+}
+h2{
+    font-weight: 600;
+}
+h5{
+    font-weight: 400;
+}
+a,p{
+    color: var(--color-text);
+}
+small{
+    color: var(--color-muted);
+}
+.nav-link{
+    color: var(--color-text)!important;
+}
+body::before, body::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+body::before {
+    top: -8rem;
+    width: 14rem;
+    height: 14rem;
+    background-color: var(--color-accent);
+}
+
+body::after {
+    top: 50rem;
+    left: 80rem;
+    width: 12rem;
+    height: 12rem;
+    background-color: var(--color-accent);
+}
+body > main,
+body > footer {
+    position: relative;
+    z-index: 1;
+}
+main{
+    margin-top: 15vh !important;
+}
+@media (min-width: 992px){
+    body::before{
+        width: 24rem;
+        height: 24rem;
+    }
+    body::after{
+        width: 20rem;
+        height: 20rem;
+    }
+    main{
+        margin-top: 50vh !important;
+    }
+}
