@@ -84,6 +84,16 @@ input{
 input::placeholder{
     color: var(--color-muted)!important;
 }
+.list-group-item-action{
+    background-color: transparent;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    border-bottom: 1px solid var(--color-surface)!important;
+}
+.list-group-item-action:hover{
+    background-color: transparent !important;
+}
 .badge{
     background-color: var(--color-footer);
     color: var(--color-accent);
