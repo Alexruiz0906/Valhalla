@@ -108,6 +108,39 @@ button{
 img{
     border-radius: 24px;
 }
+.card{
+    background-color: var(--color-surface);
+}
+.card-img-top{
+    height: 80px;
+    width: 80px;
+    border-radius: 9999px;
+}
+.card-title{
+    font-weight: 600;
+    color: var(--color-text);
+}
+.card-subtitle{
+    font-weight: 400;
+    color: var(--color-text);
+}
+.card-text{
+    font-weight: 400;
+    color: var(--color-text)
+}
+.arrow-left, .arrow-right{
+    width: 25px;
+    height: 25px;
+}
+.btn-left{
+    background-color: var(--color-footer)!important;
+}
+#testimonio1{
+    background-color: var(--color-accent);
+}
+#testimonio1 .card-title, #testimonio1 .card-subtitle, #testimonio1 .card-text{
+    color: var(--color-on-accent);
+}
 @media (min-width: 992px){
     body::before{
         width: 24rem;
