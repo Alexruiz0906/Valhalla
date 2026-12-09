@@ -1,11 +1,236 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Valhalla</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
-    
+    <header class="d-flex flex-column flex-lg-row align-items-center justify-content-around">
+        <div class="d-flex">
+            <h2>Software</h2>
+        </div>
+        <nav class="navbar navbar-expand-lg">
+            <ul class="navbar-nav flex-row flex-wrap justify-content-center column-gap-3">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about-us" class="nav-link">About us</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li class="nav-item"><a href="#plans" class="nav-link">Plans</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="d-flex align-items-center justify-content-center flex-column" id="home">
+            <div class="d-flex text-center">
+                <h1 id="heroTitle">Soluciones inteligentes para hacer crecer <br class="d-none d-lg-inline"> tu negocio
+                    en
+                    línea</h1>
+            </div>
+            <div class="">
+                <small>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+                    ayudamos a lanzar software confiable.</small>
+            </div>
+            <div class="">
+                <form>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control rounded-start-pill" placeholder="example@gmail.com"
+                            aria-label="example@gmail.com" aria-describedby="button-addon2">
+                        <button class="btn  rounded-end-pill" type="button" id="button-addon2">Suscribirme</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+        <section class="d-grid" id="about-us">
+            <div class="row gy-4">
+                <div class="col-12 col-lg-6">
+                    <span class="badge">Acerca de nosotros</span>
+                    <div class="d-flex">
+                        <h2>El mejor lugar para <br class="d-none d-lg-inline">auditar tu software</h2>
+                    </div>
+                    <div class="d-flex">
+                        <small>Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                            vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+                            concretos para corregir.</small>
+                    </div>
+                    <button class="btn rounded-pill">Conoce más →</button>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <img src="assets/img/aboutUs.jpeg" alt="" class="img-fluid">
+                </div>
+            </div>
+        </section>
+        <section class="d-grid" id="services">
+            <div class="row gy-4">
+                <div class="col-12 col-lg-6">
+                    <span class="badge">Cómo funciona</span>
+                    <div class="d-flex">
+                        <h2>Acompañamos a equipos en <br class="d-none d-lg-inline">toda Latinoamérica</h2>
+                    </div>
+                    <div class="d-flex">
+                        <small>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
+                            mientras crecen.</small>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="list-inline">
+                        <div class="list-group-item d-flex justify-content-between gap-3 my-4 m-lg-5"
+                            aria-current="true">
+                            <div class="d-flex">
+                                <img src="assets/icons/publish.svg" alt="">
+                            </div>
+                            <div class="d-flex flex-column">
+                                <h5 class="mb-1">Publicación</h5>
+                                <small class="">Planea, revisa y publica cada versión con controles
+                                    de calidad
+                                    automáticos.</small>
+                            </div>
+
+
+                        </div>
+                        <div class="list-group-item d-flex justify-content-between gap-3 my-4 m-lg-5">
+                            <div class="d-flex">
+                                <img src="assets/icons/analitics.svg" alt="">
+                            </div>
+                            <div class="d-flex flex-column">
+                                <h5 class="mb-1">Analítica</h5>
+                                <small class="">Mide el rendimiento de tu aplicación y recibe
+                                    reportes fáciles de entender.</small>
+                            </div>
+
+
+                        </div>
+                        <div class="list-group-item d-flex justify-content-between gap-3 my-4 m-lg-5">
+                            <div class="d-flex">
+                                <img src="assets/icons/engage.svg" alt="">
+                            </div>
+                            <div class="d-flex flex-column">
+                                <h5 class="mb-1">Acompañamiento</h5>
+                                <small class="">Un auditor asignado resuelve tus dudas y revisa
+                                    contigo cada
+                                    hallazgo.</small>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="d-grid" id="list">
+            <div class="row gy-4">
+                <div class="col-12 col-lg-6">
+                    <div class="list-group p-4 gap-4">
+                        <div class="list-group-item list-group-item-action" aria-current="true">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h5 class="mb-1">¿Cómo me registro en el servicio?</h5>
+                                <button class="btn  rounded-circle">+</button>
+                            </div>
+                        </div>
+                        <div class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h5 class="mb-1">¿Qué debo preparar antes de empezar? </h5>
+                                <button class="btn  rounded-circle">+</button>
+                            </div>
+                        </div>
+                        <div class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h5 class="mb-1">¿Mi empresa necesita un equipo técnico propio?</h5>
+                                <button class="btn  rounded-circle">+</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="d-flex text-center">
+                        <h1>Soluciones inteligentes para hacer crecer <br class="d-none d-lg-inline"> tu negocio en
+                            línea</h1>
+                    </div>
+                    <div class="">
+                        <small>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+                            ayudamos a lanzar software confiable.</small>
+                    </div>
+                    <div class="">
+                        <form>
+                            <div class="input-group mb-3">
+                                <input type="email" class="form-control rounded-start-pill"
+                                    placeholder="example@gmail.com" aria-label="example@gmail.com"
+                                    aria-describedby="button-addon2">
+                                <button class="btn  rounded-end-pill" type="button"
+                                    id="button-addon2">Suscribirme</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="d-grid min" id="testimonials">
+
+            <div class="row">
+                <div class="col-12 col-md-8">
+                    <span class="badge">Testimonios</span>
+                    <h2>Lo que dicen nuestros clientes</h2>
+                </div>
+                <div class="col-12 col-md-4 d-flex gap-2 justify-content-md-end align-items-end">
+                    <button class="btn  rounded-circle btn-left"><img src="assets/icons/arrow-left-svgrepo-com.svg"
+                            alt="" class="arrow-left"></button>
+                    <button class="btn  rounded-circle btn-right"><img src="assets/icons/arrow-right-svgrepo-com.svg"
+                            alt="" class="arrow-right"></button>
+                </div>
+            </div>
+
+
+            <div class="row g-4 mt-2">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100" id="testimonio1">
+                        <img src="assets/img/Gemini_Generated_Image_sed78esed78esed7.jpeg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Amelia Ortiz</h5>
+                            <small class="card-subtitle">Gerente general</small>
+                            <p class="card-text">Encontraron en una semana problemas que llevábamos meses sin ver. El
+                                reporte fue clarísimo..</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100" id="testimonio2">
+                        <img src="assets/img/Gemini_Generated_Image_vxl2nuvxl2nuvxl2.jpeg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Jacobo Restrepo</h5>
+                            <small class="card-subtitle">CTO</small>
+                            <p class="card-text">u revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                                Ahora auditamos cada trimestre.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100" id="testimonio3">
+                        <img src="assets/img/Gemini_Generated_Image_7cfluc7cfluc7cfl.jpeg" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Mariana Quintero</h5>
+                            <small class="card-subtitle">Líder de producto</small>
+                            <p class="card-text">Por fin un reporte técnico que todo el equipo
+                                entiende. Las prioridades quedaron claras desde el día uno.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="d-flex justify-content-between">
+        <p>© 2026 Valhalla. Todos los derechos reservados."</p>
+        <div class="d-flex">
+            <ul class="navbar-nav flex-row justify-content-center column-gap-3 mx-3">
+                <li class="nav-item"><a href="#about-us" class="nav-link">Nosotros</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Servicios</a></li>
+                <li class="nav-item"><a href="#home" class="nav-link">Volver arriba ↑</a></li>
+            </ul>
+        </div>
+    </footer>
+
 </body>
+
 </html>
