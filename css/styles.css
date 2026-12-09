@@ -141,6 +141,25 @@ img{
 #testimonio1 .card-title, #testimonio1 .card-subtitle, #testimonio1 .card-text{
     color: var(--color-on-accent);
 }
+/* ===== Planes ===== */
+#plans li{
+    color: var(--color-text);
+}
+.plan-price{
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+#plan-destacado{
+    background-color: var(--color-accent);
+}
+#plan-destacado .card-title, #plan-destacado .card-subtitle,
+#plan-destacado .plan-price, #plan-destacado .plan-price small, #plan-destacado li{
+    color: var(--color-on-accent);
+}
+#plan-destacado button{
+    background-color: var(--color-on-accent)!important;
+    color: var(--color-accent);
+}
 @media (min-width: 992px){
     body::before{
         width: 24rem;
