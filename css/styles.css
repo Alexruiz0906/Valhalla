@@ -34,8 +34,17 @@ a,p{
 small{
     color: var(--color-muted);
 }
+#home{
+    min-height: 25vh;
+}
 .nav-link{
     color: var(--color-text)!important;
+}
+#heroTitle {
+    background: radial-gradient(circle at center, var(--color-text), var(--color-accent));
+    background-clip: text;           /* recorta el fondo a la forma del texto */
+    -webkit-text-fill-color: transparent; /* deja ver el fondo a través de las letras */
+    color: transparent;
 }
 body::before, body::after {
     content: '';
@@ -67,6 +76,16 @@ body > footer {
 }
 main{
     margin-top: 15vh !important;
+}
+input{
+    background-color: transparent !important;
+    border-color: var(--color-accent) !important;
+}
+input::placeholder{
+    color: var(--color-muted)!important;
+}
+button{
+    background-color: var(--color-accent)!important;
 }
 @media (min-width: 992px){
     body::before{
